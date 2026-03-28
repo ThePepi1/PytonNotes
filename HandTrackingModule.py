@@ -10,8 +10,8 @@ class handDetectore():
     def __init__(self,  mode = False, maxHands = 2, detectionCon = 0.5, trackCon = 0.5 ) -> None:
         self.mode = mode
         self.maxHands = maxHands
-        self.detectionCon = detectionCon;
-        self.trackCon = trackCon;
+        self.detectionCon = detectionCon
+        self.trackCon = trackCon
         self.mpHands = mp.solutions.hands
         self.hands = self.mpHands.Hands()
         self.mpDraw = mp.solutions.drawing_utils
